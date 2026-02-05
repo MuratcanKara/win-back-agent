@@ -1,4 +1,4 @@
-E-Ticaret Müşteri Geri Kazanım (Win-back) Ajanı
+E-Ticaret Müşteri Geri Kazanım (Win-back) Ajanı:
 Bu proje, e-ticaret platformlarında çeşitli nedenlerle küsen veya alışverişi bırakan (churn) müşterileri geri kazanmak için otonom kararlar alan ve kişiselleştirilmiş iletişim süreçlerini yöneten bir Agentic AI iş akışıdır.
 
 Sıradan chatbotların aksine, bu sistem müşteri değerini (LTV) ve şikayet geçmişini analiz ederek şirket politikaları çerçevesinde otonom kararlar alır ve bu kararları etik/ticari denetime tabi tutar.
